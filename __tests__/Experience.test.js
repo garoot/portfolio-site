@@ -20,7 +20,7 @@ describe('Professional experience', () => {
       .getAllByRole('heading', { level: 3 })
       .map((heading) => heading.textContent);
 
-    expect(headings[0]).toBe('AI Systems Engineer');
+    expect(headings[0]).toBe('Founder & AI Solutions Engineer');
     expect(headings[1]).toBe('AI / Software Engineer');
     expect(headings.at(-1)).toBe(
       'Purchasing Representative / Digital Sales Support'
@@ -31,7 +31,7 @@ describe('Professional experience', () => {
     expect(
       screen.getByText(/Owned delivery from client requirements/i)
     ).toBeInTheDocument();
-    expect(screen.getByText(/3,500\+ course registrations/i)).toBeInTheDocument();
+    expect(screen.getByText(/3,500\+ registered learners/i)).toBeInTheDocument();
   });
 });
 
@@ -46,10 +46,10 @@ describe('Education and credentials', () => {
     });
   });
 
-  it('distinguishes earned, current, completed, and preparation states', () => {
+  it('distinguishes earned credentials, completed training, and exam preparation', () => {
     expect(screen.getAllByText('EARNED')).toHaveLength(2);
-    expect(screen.getAllByText('COMPLETED')).toHaveLength(2);
-    expect(screen.getByText('IN PROGRESS')).toBeInTheDocument();
-    expect(screen.getAllByText('IN PREPARATION')).toHaveLength(2);
+    expect(screen.getAllByText('COMPLETED')).toHaveLength(3);
+    expect(screen.queryByText('IN PROGRESS')).not.toBeInTheDocument();
+    expect(screen.getAllByText('IN PREPARATION')).toHaveLength(1);
   });
 });

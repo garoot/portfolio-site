@@ -39,6 +39,7 @@ const TONE = {
 const CHIP_TONE = {
   EARNED: 'earned',
   CURRENT: 'current',
+  COMPLETED: 'training',
   'IN PROGRESS': 'prep',
 };
 
@@ -77,7 +78,7 @@ export default function Timeline() {
             The full career story
           </h2>
           <p className={s.lead}>
-            Thirteen milestones in order, 01 → 13 — three currently running.
+            Education, independent work, and professional experience in chronological order.
           </p>
         </div>
 

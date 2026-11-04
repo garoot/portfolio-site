@@ -17,26 +17,26 @@ import s from '../styles/page.module.css';
 
 const SITE_URL = 'https://garoot.ai/';
 
-const TITLE = 'Abdulmajeed Garoot — AI Systems Engineer';
+const TITLE = 'Abdulmajeed Garoot | Software & AI Engineer';
 
 const DESCRIPTION =
-  'AI Systems Engineer in Riyadh designing production AI and cloud-native solutions across solution architecture, RAG, multi-agent systems, API integration, and reliability. Building Mouja.ai.';
+  'Software and AI engineer in Jeddah connecting business requirements with model evaluation, software integration, and controls for quality, cost, and human review. Founder of Mouja.ai. Open to relocation.';
 
 const OG_DESCRIPTION =
-  'Production AI and cloud-native systems spanning solution architecture, LLM orchestration, RAG, API integration, and reliability.';
+  'Practical AI solutions through requirements analysis, model evaluation, and software delivery. Independent product builder and founder of Mouja.ai.';
 
 const PERSON_JSON_LD = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Abdulmajeed Garoot',
-  jobTitle: 'AI Systems Engineer',
+  jobTitle: 'Software & AI Engineer',
   description: DESCRIPTION,
   url: SITE_URL,
   email: 'mailto:majeed@garoot.ai',
   telephone: '+966599123218',
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Riyadh',
+    addressLocality: 'Jeddah',
     addressCountry: 'SA',
   },
   nationality: {

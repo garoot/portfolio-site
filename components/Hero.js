@@ -11,17 +11,17 @@ export default function Hero() {
         <div className={s.copy}>
           <span className={s.eyebrow}>
             <span className={s.eyebrowDot} aria-hidden="true" />
-            <span className={s.eyebrowText}>AI SYSTEMS · CLOUD · RELIABILITY</span>
+            <span className={s.eyebrowText}>AI SOLUTIONS · DELIVERY · CONTROLS</span>
           </span>
 
           <h1 id="hero-title" className={s.title}>
-            I build and operate production AI systems
+            I turn business needs into practical AI solutions.
           </h1>
 
           <p className={s.sub}>
-            I translate complex requirements into reliable AI and digital
-            solutions—from architecture and implementation to production
-            delivery.
+            I combine software engineering and entrepreneurial experience to
+            define requirements, evaluate models, and build AI workflows with
+            clear controls for quality, cost, and human review.
           </p>
 
           <div className={s.actions}>
@@ -56,7 +56,7 @@ export default function Hero() {
             priority
             sizes="(max-width: 900px) 210px, 330px"
           />
-          <span className={s.place}>RIYADH · SAUDI ARABIA</span>
+          <span className={s.place}>JEDDAH · SAUDI ARABIA</span>
         </div>
       </div>
     </section>

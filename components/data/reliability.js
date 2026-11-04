@@ -1,57 +1,53 @@
-// data/reliability.js
-//
-// Six proof cards plus the single dark evidence tile.
-// Every figure here is already stated in the Mouja.ai project lenses —
-// nothing is extrapolated.
+// Current project evidence. Local integrations and design objectives are
+// distinguished from deployed capabilities or measured savings.
 
 export const PROOF_CARDS = [
   {
-    id: 'validation',
+    id: 'requirements',
     icon: 'check',
-    title: 'Validation & Safeguards',
-    body: 'Response checks, structured prompting, and invalid output blocked before persistence.',
+    title: 'Requirements & Acceptance',
+    body: 'Reference videos translated into measurable acceptance criteria for AI workflows.',
   },
   {
-    id: 'observability',
+    id: 'evaluation',
     icon: 'activity',
-    title: 'Observability & Traceability',
-    body: 'Structured logging and traceability built into production AI services.',
+    title: 'Model Evaluation',
+    body: 'Models benchmarked across quality, latency, and cost, with 24 candidate workflows documented.',
   },
   {
-    id: 'resiliency',
-    icon: 'refresh',
-    title: 'Resiliency & Failure Recovery',
-    body: 'Retries and fallback handling across AI workflows and integrations.',
+    id: 'review',
+    icon: 'scale',
+    title: 'Human Review',
+    body: 'Approval steps built into local video editing integrations to keep decisions reviewable.',
   },
   {
-    id: 'security',
+    id: 'traceability',
     icon: 'shield',
-    title: 'Security Controls',
-    body: 'Bounded extraction with 31 passing SSRF and URL-security tests.',
+    title: 'Traceability',
+    body: 'Versioned prompts and experiment records preserve the context behind implementation decisions.',
   },
   {
     id: 'cost',
     icon: 'cost',
-    title: 'Cost Awareness',
-    body: 'Cost optimization in backend work; $0.09 validated per staging profile.',
+    title: 'Cost Controls',
+    body: 'Cost controls in local integrations, with token minimization guiding workflow design.',
   },
   {
-    id: 'risk',
-    icon: 'scale',
-    title: 'Risk & Governance',
-    body: 'CRMO earned (Apr 2026). Responsible AI governance — developing; AIGP in preparation.',
+    id: 'recovery',
+    icon: 'refresh',
+    title: 'Failure Handling',
+    body: 'Response checks, retries, and fallbacks across AI workflows and service integrations.',
   },
 ];
 
 export const EVIDENCE_TILE = {
-  label: 'VERIFIED IN STAGING — MOUJA.AI',
-  headlineTime: '48.2s',
-  headlineCost: '$0.09',
-  subject: 'one live Arabic merchant profile',
+  label: 'MOUJA.AI · EVALUATION & INTEGRATION',
+  headline: '24',
+  subject: 'candidate workflows documented',
   lines: [
-    { text: '799 unit tests passing' },
-    { text: '31 SSRF & URL-security tests passing' },
-    { text: '4 authenticated idempotent mutations' },
-    { text: 'invalid output blocked before persistence', marker: true },
+    { text: '2 video editing services integrated locally' },
+    { text: 'Quality, latency, and cost compared' },
+    { text: 'Versioned prompts and approval steps' },
+    { text: 'Token minimization is a design objective', marker: true },
   ],
 };

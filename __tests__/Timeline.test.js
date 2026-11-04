@@ -40,16 +40,16 @@ describe('Timeline', () => {
     );
   });
 
-  it('includes the LinkedIn freelance experience with ownership evidence', () => {
+  it('includes independent work with ownership evidence', () => {
     expect(screen.getByText('05/2019 – 03/2023')).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: 'Freelance' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Independent Software Developer & Technology Consultant' })).toBeInTheDocument();
     expect(
       screen.getByText(/owned delivery from client requirements/i)
     ).toBeInTheDocument();
-    expect(screen.getByText(/3,500\+ course registrations/i)).toBeInTheDocument();
+    expect(screen.getByText(/3,500\+ registered learners/i)).toBeInTheDocument();
   });
 
-  it('includes the LinkedIn Teaching Assistant role', () => {
+  it('includes the Teaching Assistant role', () => {
     expect(
       screen.getByRole('heading', { name: 'Teaching Assistant' })
     ).toBeInTheDocument();
@@ -57,8 +57,8 @@ describe('Timeline', () => {
     expect(screen.getByText('01/2022 – 12/2022')).toBeInTheDocument();
   });
 
-  it('uses the current LinkedIn title for Human Managed', () => {
-    expect(screen.getByRole('heading', { name: 'AI Engineer' })).toBeInTheDocument();
+  it('uses the current CV title for Human Managed', () => {
+    expect(screen.getByRole('heading', { name: 'AI Systems Engineer' })).toBeInTheDocument();
   });
 
   it('renders date ranges, including open-ended ones', () => {
@@ -72,8 +72,8 @@ describe('Timeline', () => {
     expect(screen.getAllByText('EARNED')).toHaveLength(2);
   });
 
-  it('marks in-progress work without implying completion', () => {
-    expect(screen.getAllByText('IN PROGRESS').length).toBeGreaterThan(0);
+  it('distinguishes completed training from current work', () => {
+    expect(screen.getByText('COMPLETED')).toBeInTheDocument();
     expect(screen.getAllByText('CURRENT')).toHaveLength(2);
   });
 
@@ -85,7 +85,7 @@ describe('Timeline', () => {
 
   it('composes organisation and location when both are present', () => {
     expect(
-      screen.getByText('Human Managed · Remote — Singapore')
+      screen.getByText('Human Managed · Remote, Singapore')
     ).toBeInTheDocument();
   });
 });

@@ -16,7 +16,8 @@ describe('Selected systems', () => {
     expect(screen.getByRole('heading', { name: 'LearnShift' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Mouja.ai' })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: 'Rokn.ai' })).toBeInTheDocument();
-    expect(screen.getAllByText('LIVE')).toHaveLength(2);
+    expect(screen.getAllByText('LIVE')).toHaveLength(1);
+    expect(screen.getByText('ACTIVE R&D')).toBeInTheDocument();
     expect(screen.getByText('PAUSED')).toBeInTheDocument();
     expect(screen.getByText('PRODUCT R&D · PAUSED')).toBeInTheDocument();
   });
@@ -60,7 +61,7 @@ describe('Selected systems', () => {
 
   it('preserves the Hackergee traction evidence', () => {
     expect(screen.getByText('3,500+')).toBeInTheDocument();
-    expect(screen.getByText(/Hackergee course:/)).toBeInTheDocument();
+    expect(screen.getByText(/Earlier platform HackerGee:/)).toBeInTheDocument();
   });
 
   it('preserves LearnShift actions', () => {
@@ -115,7 +116,7 @@ describe('Selected systems', () => {
 
   it('gives each project one prominent evidence point', () => {
     expect(screen.getByText('3,500+')).toBeInTheDocument();
-    expect(screen.getByText('799')).toBeInTheDocument();
+    expect(screen.getByText('24')).toBeInTheDocument();
   });
 
   it('collapses secondary project details on mobile and expands them accessibly', async () => {

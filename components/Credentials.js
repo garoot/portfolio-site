@@ -84,8 +84,8 @@ export default function Credentials() {
         Education &amp; credentials
       </h2>
       <p className={s.lead}>
-        Earned qualifications, current professional development, and planned
-        certifications — clearly distinguished.
+        Education, completed training, and earned certifications, alongside
+        my current exam preparation.
       </p>
 
       <div className={s.grid}>

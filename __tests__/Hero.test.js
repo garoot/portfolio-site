@@ -7,15 +7,15 @@ describe('Hero', () => {
 
   it('renders the approved headline as the page h1', () => {
     const h1 = screen.getByRole('heading', { level: 1 });
-    expect(h1).toHaveTextContent('I build and operate production AI systems');
+    expect(h1).toHaveTextContent('I turn business needs into practical AI solutions.');
   });
 
   it('renders the eyebrow and supporting line', () => {
     expect(
-      screen.getByText('AI SYSTEMS · CLOUD · RELIABILITY')
+      screen.getByText('AI SOLUTIONS · DELIVERY · CONTROLS')
     ).toBeInTheDocument();
     expect(
-      screen.getByText(/I translate complex requirements into reliable AI and digital/i)
+      screen.getByText(/I combine software engineering and entrepreneurial experience/i)
     ).toBeInTheDocument();
   });
 
@@ -39,8 +39,8 @@ describe('Hero', () => {
     expect(mascot).toHaveAttribute('src', '/character9.png');
   });
 
-  it('preserves the Riyadh location metadata', () => {
-    expect(screen.getByText('RIYADH · SAUDI ARABIA')).toBeInTheDocument();
+  it('reflects the current Jeddah location', () => {
+    expect(screen.getByText('JEDDAH · SAUDI ARABIA')).toBeInTheDocument();
   });
 
   it('opens external links safely', () => {

@@ -11,14 +11,13 @@ export default function About() {
           <SectionLabel>About</SectionLabel>
 
           <h2 id="about-title" className={s.title}>
-            AI Systems Engineer translating business and technical requirements
-            into reliable AI and cloud-native solutions.
+            Software &amp; AI Engineer focused on generative AI solutions and delivery.
           </h2>
 
           <p className={s.body}>
-            I work across stakeholder-facing solution design, AI engineering,
-            cloud and backend systems, and the production controls needed to
-            deliver technology reliably.
+            I bring a Master of Data Science and experience building products
+            from the ground up. I connect business goals with data readiness,
+            model evaluation, and integration, guided by CPMAI principles.
           </p>
 
           <a className={s.jump} href="#work">
@@ -32,21 +31,21 @@ export default function About() {
             <span className={s.num}>01</span>
             <span>
               <strong>Understand the problem</strong>
-              <span>Clarify business and technical requirements with stakeholders.</span>
+              <span>Clarify requirements and define what a useful result looks like.</span>
             </span>
           </li>
           <li>
             <span className={s.num}>02</span>
             <span>
-              <strong>Architect the solution</strong>
-              <span>Select the approach, integrations, controls, and delivery path.</span>
+              <strong>Evaluate the approach</strong>
+              <span>Compare quality, latency, and cost against the intended use.</span>
             </span>
           </li>
           <li>
             <span className={s.num}>03</span>
             <span>
-              <strong>Own reliable delivery</strong>
-              <span>Build, validate, deploy, observe, and improve the system.</span>
+              <strong>Build with controls</strong>
+              <span>Integrate validation, human review, and traceability into the workflow.</span>
             </span>
           </li>
         </ol>

@@ -4,31 +4,32 @@
 export const EXPERIENCE_ITEMS = [
   {
     id: 'mouja',
-    title: 'AI Systems Engineer',
-    org: 'Mouja.ai — AI Growth Intelligence for Saudi E-commerce',
+    title: 'Founder & AI Solutions Engineer',
+    org: 'Mouja.ai · Independent AI engineering project',
     start: { month: 7, year: 2026 },
     end: null,
     status: 'CURRENT',
     link: 'https://mouja.ai/',
     linkLabel: 'mouja.ai',
     scope:
-      'Building an AI-native growth intelligence platform for Saudi e-commerce.',
+      'Building AI workflows for merchant research and content production, from requirements through evaluation and local integration.',
     highlights: [
-      'Engineered a two-agent workflow for merchant profiling and Saudi UGC opportunity analysis.',
-      'Implemented nine v1 ingestion API operations with authenticated, idempotent mutations, validation controls, and 799 passing unit tests.',
+      'Benchmarked models across quality, latency, and cost, documenting 24 candidate workflows.',
+      'Integrated two video editing services locally with approvals, versioned prompts, and cost controls.',
+      'Designed task specific workflows with token minimization as a design objective.',
     ],
     technologies:
-      'Agentic AI · REST APIs · Validation · Security controls · Production reliability',
+      'Requirements · Model evaluation · LLM integration · Human review · Cost controls',
   },
   {
     id: 'learnshift',
     title: 'AI / Software Engineer',
-    org: 'LearnShift — AI-Enabled Learning Platform',
+    org: 'LearnShift · Independent community learning project',
     start: { month: 7, year: 2025 },
     end: null,
     status: 'CURRENT',
     scope:
-      'Building and operating an AI-enabled learning platform with contextual tutor interactions.',
+      'Extending HackerGee through free and affordable learning materials with contextual AI tutoring.',
     highlights: [
       'Designed context-aware retrieval workflows using learner progress and course-content state.',
       'Built backend APIs, RAG services, and automated deployments spanning courses, users, playback, and AI tutor workflows.',
@@ -37,16 +38,15 @@ export const EXPERIENCE_ITEMS = [
   },
   {
     id: 'ai-engineer',
-    title: 'AI Engineer',
+    title: 'AI Systems Engineer',
     org: 'Human Managed',
-    location: 'Remote — Singapore',
+    location: 'Remote, Singapore',
     start: { month: 10, year: 2024 },
-    end: { month: 2, year: 2025 },
+    end: { month: 1, year: 2025 },
     scope:
-      'Translated business and IT requirements into production-ready AI solutions with stakeholders.',
+      'Translated stakeholder requirements into backend services and AI retrieval workflows.',
     highlights: [
-      'Designed backend services, RAG pipelines, context management, structured prompting, and REST API integrations.',
-      'Improved production resiliency through validation, observability, structured logging, and traceability.',
+      'Supported AI solution delivery through validation, monitoring, and issue tracking.',
     ],
     technologies: 'AI workflows · RAG · REST APIs · Observability · Traceability',
   },
@@ -62,8 +62,8 @@ export const EXPERIENCE_ITEMS = [
   },
   {
     id: 'freelance',
-    title: 'Freelance',
-    org: 'Freelance (Self-employed)',
+    title: 'Independent Software Developer & Technology Consultant',
+    org: 'Self employed',
     location: 'Remote',
     start: { month: 5, year: 2019 },
     end: { month: 3, year: 2023 },
@@ -71,7 +71,7 @@ export const EXPERIENCE_ITEMS = [
       'Delivered web development, digital product, and technology consulting engagements for individuals, startups, and businesses.',
     highlights: [
       'Owned delivery from client requirements and technology selection through solution architecture, full-stack implementation, deployment, and support.',
-      'Built and operated HackerGee, attracting 3,500+ course registrations and developing a professional network that led to client delivery and startup consulting opportunities.',
+      'Built and operated HackerGee.io, an online learning platform serving 3,500+ registered learners.',
     ],
     technologies:
       'React · Django · Express.js · SQL · REST APIs · Docker · CI/CD',
@@ -80,6 +80,7 @@ export const EXPERIENCE_ITEMS = [
     id: 'amer-hotel',
     title: 'Purchasing Representative / Digital Sales Support',
     org: 'Amer Alshahrani Hotel',
+    location: 'Saudi Arabia',
     start: { month: 12, year: 2018 },
     end: { month: 2, year: 2020 },
     scope:

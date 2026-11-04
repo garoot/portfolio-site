@@ -30,11 +30,11 @@ export default function Reliability() {
       <SectionLabel>Reliability &amp; Evidence</SectionLabel>
 
       <h2 id="reliability-title" className={s.heading}>
-        How the systems behave
+        How I evaluate and control AI
       </h2>
       <p className={s.lead}>
-        Validation, observability, recovery, security, cost, and risk — each
-        backed by shipped work, not claims.
+        Practical controls across requirements, experimentation, and integration.
+        Current evidence from Mouja&apos;s local development work.
       </p>
 
       <div className={s.layout}>
@@ -53,12 +53,11 @@ export default function Reliability() {
           })}
         </ul>
 
-        <aside className={s.tile} aria-label="Verified staging evidence">
+        <aside className={s.tile} aria-label="Mouja evaluation and local integration evidence">
           <span className={s.tileLabel}>{EVIDENCE_TILE.label}</span>
 
           <p className={s.figure}>
-            {EVIDENCE_TILE.headlineTime} ·{' '}
-            <span className={s.cost}>{EVIDENCE_TILE.headlineCost}</span>
+            <span className={s.cost}>{EVIDENCE_TILE.headline}</span>
           </p>
           <p className={s.subject}>{EVIDENCE_TILE.subject}</p>
 

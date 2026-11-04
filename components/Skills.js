@@ -19,11 +19,11 @@ export default function Skills() {
       <SectionLabel>Skills</SectionLabel>
 
       <h2 id="skills-title" className={s.title}>
-        Four capability domains
+        Three capability domains
       </h2>
       <p className={s.lead}>
-        Architecture, AI engineering, production systems, and governance
-        foundations—organized around how reliable solutions are delivered.
+        From business requirements to model evaluation, software integration,
+        and controls for reliable delivery.
       </p>
 
       <div className={s.rows}>

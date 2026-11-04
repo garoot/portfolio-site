@@ -6,8 +6,8 @@ import { SKILL_GROUPS } from '../components/data/skills';
 describe('Skills', () => {
   beforeEach(() => render(<Skills />));
 
-  it('renders exactly the four approved capability domains', () => {
-    expect(SKILL_GROUPS).toHaveLength(4);
+  it('renders the three current capability domains', () => {
+    expect(SKILL_GROUPS).toHaveLength(3);
     SKILL_GROUPS.forEach((g) => {
       expect(
         screen.getByRole('button', { name: new RegExp(g.label, 'i') })
@@ -21,13 +21,12 @@ describe('Skills', () => {
 
   it('opens the first domain by default and hides the rest', () => {
     const panels = panelsOf();
-    expect(panels).toHaveLength(4);
+    expect(panels).toHaveLength(3);
     panels.forEach((p) => expect(p).toHaveAttribute('role', 'region'));
 
     expect(panels[0]).not.toHaveAttribute('hidden');
     expect(panels[1]).toHaveAttribute('hidden');
     expect(panels[2]).toHaveAttribute('hidden');
-    expect(panels[3]).toHaveAttribute('hidden');
   });
 
   it('expands a domain on click and collapses the previous one', () => {
@@ -57,9 +56,9 @@ describe('Skills', () => {
     });
   });
 
-  it('keeps the governance qualifier visible and unweakened', () => {
+  it('includes practical governance controls', () => {
     expect(
-      screen.getByText('Responsible AI Governance — Developing')
+      screen.getByText('Human Review')
     ).toBeInTheDocument();
   });
 

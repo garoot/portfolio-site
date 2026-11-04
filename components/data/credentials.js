@@ -12,7 +12,6 @@ export const CREDENTIAL_GROUPS = [
       {
         title: 'Master of Data Science (Professional)',
         sub: 'Deakin University · Melbourne, Australia · Sep 2025',
-        sub2: 'GPA equivalent: 3.75/4.00',
       },
       {
         title: 'Bachelor of Computer Science',
@@ -45,7 +44,7 @@ export const CREDENTIAL_GROUPS = [
       {
         title: 'Modern Software Engineering & AI Systems Bootcamp',
         sub: 'Tuwaiq Academy · Jul–Sep 2026',
-        status: 'IN PROGRESS',
+        status: 'COMPLETED',
       },
       {
         title: 'MISK Launchpad 8.0',
@@ -65,16 +64,9 @@ export const CREDENTIAL_GROUPS = [
     category: 'PREP',
     rows: [
       {
-        title: 'Microsoft Certified: Azure AI Apps and Agents Developer Associate',
-        sub: 'Exam AI-103: Developing AI Apps and Agents on Azure',
+        title: 'PMI Certified Professional in Managing AI (PMI-CPMAI)',
+        sub: 'Exam preparation',
         status: 'IN PREPARATION',
-        href: 'https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103',
-      },
-      {
-        title: 'IAPP Artificial Intelligence Governance Professional (AIGP)',
-        sub: 'iapp.org/certify/aigp',
-        status: 'IN PREPARATION',
-        href: 'https://iapp.org/certify/aigp',
       },
     ],
   },

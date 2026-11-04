@@ -46,8 +46,8 @@ export default function Experience() {
         Professional experience
       </h2>
       <p className={s.lead}>
-        Recent work first — spanning AI systems, digital products, consulting,
-        and end-to-end solution delivery.
+        Entrepreneurial and professional work across AI systems, digital
+        products, consulting, and delivery.
       </p>
 
       <ol className={s.list}>

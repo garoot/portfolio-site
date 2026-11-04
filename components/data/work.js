@@ -7,7 +7,7 @@ export const WORK_PROJECTS = [
   {
     id: 'learnshift',
     title: 'LearnShift',
-    tagline: 'AI-enabled learning platform with contextual tutor responses',
+    tagline: 'Accessible learning with contextual AI tutoring',
     period: '07/2025 – Present',
     status: 'LIVE',
     video: '/learnshift-preview.mp4',
@@ -17,7 +17,7 @@ export const WORK_PROJECTS = [
       {
         k: 'PRODUCT',
         primary: true,
-        t: 'Built LearnShift.io after running Hackergee, whose online course drew 3,500+ registrations. The platform combines course delivery, learner progress, playback, and contextual AI tutoring.',
+        t: 'Built LearnShift as an extension of HackerGee, offering free and affordable learning materials with contextual AI tutoring.',
       },
       {
         k: 'OWNERSHIP',
@@ -39,9 +39,9 @@ export const WORK_PROJECTS = [
       },
     ],
     highlight: {
-      prefix: 'Hackergee course:',
+      prefix: 'Earlier platform HackerGee:',
       figure: '3,500+',
-      suffix: 'registrations',
+      suffix: 'registered learners',
     },
     actions: [
       { label: 'Live Site', href: 'https://learnshift.io/', variant: 'dark' },
@@ -56,44 +56,44 @@ export const WORK_PROJECTS = [
   {
     id: 'mouja',
     title: 'Mouja.ai',
-    tagline: 'AI Growth Intelligence for Saudi E-commerce',
+    tagline: 'AI workflows for merchant research and content production',
     period: '07/2026 – Present',
-    status: 'LIVE',
+    status: 'ACTIVE R&D',
+    statusTone: 'current',
     logo: '/mouja-pixel-media-logo.svg',
     video: '/mouja-preview.mp4',
     // Static fallback for loading failures and reduced-motion preferences.
-    image: '/rokn_homepage.png',
-    imageAlt: 'Legacy Rokn.ai homepage capture',
-    imageNotice: 'LEGACY ROKN.AI INTERFACE',
+    image: '/mouja-preview.webp',
+    imageAlt: 'Mouja.ai interface for creating video content for Saudi brands',
     lenses: [
       {
         k: 'PRODUCT',
         primary: true,
-        t: 'An AI-native growth intelligence platform for Saudi e-commerce.',
+        t: 'Founded Mouja.ai to explore practical AI workflows for merchant research and content production.',
       },
       {
-        k: 'OWNERSHIP',
+        k: 'REQUIREMENTS',
         primary: true,
-        t: 'Engineered a two-agent workflow for Salla merchant profiling and Saudi UGC opportunity analysis.',
+        t: 'Analyzed reference videos and translated business needs into measurable acceptance criteria.',
       },
       {
-        k: 'VALIDATION',
+        k: 'EVALUATION',
         primary: true,
-        t: 'Validated one live Arabic profile in staging at 48.2 seconds and $0.09, blocking invalid output before persistence.',
+        t: 'Benchmarked models across quality, latency, and cost, documenting 24 candidate workflows.',
       },
       {
-        k: 'SECURITY',
-        t: 'Tested bounded Salla extraction on five public storefronts, backed by 31 passing SSRF and URL-security tests.',
+        k: 'INTEGRATION',
+        t: 'Integrated two video editing services locally with approvals, versioned prompts, and cost controls.',
       },
       {
-        k: 'API',
-        t: 'Implemented all nine v1 ingestion API operations, including four authenticated idempotent mutations, validated by 799 passing unit tests.',
+        k: 'ARCHITECTURE',
+        t: 'Refactored the codebase around module boundaries and automated checks. Targeted verification fell from 225 to 94 seconds, a 58% reduction.',
       },
     ],
     highlight: {
-      prefix: 'Validated by',
-      figure: '799',
-      suffix: 'passing unit tests',
+      prefix: 'Evaluation record:',
+      figure: '24',
+      suffix: 'candidate workflows documented',
     },
     actions: [
       { label: 'mouja.ai', href: 'https://mouja.ai/', variant: 'dark' },

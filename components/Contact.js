@@ -10,10 +10,10 @@ export default function Contact() {
         <SectionLabel>Contact</SectionLabel>
 
         <h2 id="contact-title" className={s.heading}>
-          Open to solution engineering and AI systems work.
+          Open to AI solutions, software engineering, and delivery roles.
         </h2>
 
-        <p className={s.who}>Abdulmajeed Garoot · Riyadh, Saudi Arabia</p>
+        <p className={s.who}>Abdulmajeed Garoot · Jeddah, Saudi Arabia · Open to relocation</p>
 
         <div className={s.actions}>
           <Button href="mailto:majeed@garoot.ai" variant="dark">
@@ -41,7 +41,7 @@ export default function Contact() {
         </div>
 
         <p className={s.meta}>
-          garoot.ai · Arabic — Native · English — Professional proficiency
+          garoot.ai · Arabic: Native · English: Professional proficiency
           (IELTS Academic 6.5) · Saudi National ·{' '}
           <a className={s.tel} href="tel:+966599123218">
             +966 59 912 3218
@@ -52,7 +52,7 @@ export default function Contact() {
 
       <footer className={s.footer}>
         <span>© 2026 Abdulmajeed Garoot</span>
-        <span className={s.footerMeta}>Riyadh, Saudi Arabia</span>
+        <span className={s.footerMeta}>Jeddah, Saudi Arabia</span>
       </footer>
     </>
   );

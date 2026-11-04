@@ -82,12 +82,11 @@ describe('Reliability & Evidence', () => {
     });
   });
 
-  it('renders the verified staging evidence exactly', () => {
+  it('renders current evaluation evidence and local integration scope', () => {
     expect(screen.getByText(EVIDENCE_TILE.label)).toBeInTheDocument();
-    expect(screen.getByText(/48\.2s/)).toBeInTheDocument();
-    expect(screen.getByText('$0.09')).toBeInTheDocument();
+    expect(screen.getByText('24')).toBeInTheDocument();
     expect(
-      screen.getByText('one live Arabic merchant profile')
+      screen.getByText('candidate workflows documented')
     ).toBeInTheDocument();
 
     EVIDENCE_TILE.lines.forEach((l) => {
@@ -95,10 +94,10 @@ describe('Reliability & Evidence', () => {
     });
   });
 
-  it('keeps CRMO earned and governance clearly developing', () => {
+  it('keeps token minimization qualified as a design objective', () => {
     expect(
       screen.getByText(
-        'CRMO earned (Apr 2026). Responsible AI governance — developing; AIGP in preparation.'
+        'Token minimization is a design objective'
       )
     ).toBeInTheDocument();
   });

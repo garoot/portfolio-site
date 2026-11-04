@@ -63,7 +63,7 @@ describe('Home page structure', () => {
     const h2s = screen
       .getAllByRole('heading', { level: 2 })
       .map((h) => h.textContent);
-    ['Selected systems', 'Professional experience', 'Four capability domains', 'How the systems behave', 'Education & credentials', 'Stories in motion'].forEach(
+    ['Selected systems', 'Professional experience', 'Three capability domains', 'How I evaluate and control AI', 'Education & credentials', 'Stories in motion'].forEach(
       (title) => expect(h2s).toContain(title)
     );
   });
@@ -111,7 +111,7 @@ describe('reduced motion', () => {
     setReducedMotion(true);
     render(<Home />);
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(
-      'I build and operate production AI systems'
+      'I turn business needs into practical AI solutions.'
     );
     SECTION_IDS.forEach((id) => {
       expect(document.getElementById(id)).toBeInTheDocument();

@@ -42,7 +42,7 @@ const JOURNEY_ITEMS = [
     start: { month: 3, year: 2023 },
     end: { month: 9, year: 2025 },
     description:
-      'Applied data science and machine learning with focus on software engineering, AI engineering, and real-world systems. GPA equivalent: 3.75/4.00.',
+      'Applied data science and machine learning with focus on software engineering, AI engineering, and practical systems.',
   },
 
   {
@@ -86,14 +86,14 @@ const JOURNEY_ITEMS = [
   {
     id: 'tuwaiq',
     type: 'education',
-    category: 'PREP',
-    status: 'IN PROGRESS',
+    category: 'TRAINING',
+    status: 'COMPLETED',
     title: 'Modern Software Engineering & AI Systems Bootcamp',
     org: 'Tuwaiq Academy',
     start: { month: 7, year: 2026 },
-    end: null,
+    end: { month: 9, year: 2026 },
     description:
-      'Intensive program covering modern software engineering practice and applied AI systems. Expected completion: 09/2026.',
+      'Completed intensive training in modern software engineering practice and applied AI systems in September 2026.',
   },
 ];
 
