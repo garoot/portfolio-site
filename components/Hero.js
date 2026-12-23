@@ -19,9 +19,9 @@ export default function Hero() {
           </h1>
 
           <p className={s.sub}>
-            I combine software engineering and entrepreneurial experience to
-            define requirements, evaluate models, and build AI workflows with
-            clear controls for quality, cost, and human review.
+            I’m a Software &amp; AI Engineer focused on AI project delivery and
+            model evaluation. I translate business needs into measurable
+            requirements and integrate solutions with human review and cost controls.
           </p>
 
           <div className={s.actions}>

@@ -4,7 +4,7 @@
 export const EXPERIENCE_ITEMS = [
   {
     id: 'mouja',
-    title: 'Founder & AI Solutions Engineer',
+    title: 'AI Project Manager',
     org: 'Mouja.ai · Independent AI engineering project',
     start: { month: 7, year: 2026 },
     end: null,
@@ -14,9 +14,10 @@ export const EXPERIENCE_ITEMS = [
     scope:
       'Building AI workflows for merchant research and content production, from requirements through evaluation and local integration.',
     highlights: [
-      'Benchmarked models across quality, latency, and cost, documenting 24 candidate workflows.',
-      'Integrated two video editing services locally with approvals, versioned prompts, and cost controls.',
-      'Designed task specific workflows with token minimization as a design objective.',
+      'Defined acceptance criteria for video edits covering action accuracy, timing, and visual consistency.',
+      'Analyzed reference videos and benchmarked models across quality, latency, and cost, documenting 24 candidate workflows.',
+      'Integrated two video editing services in a local test environment with approval checkpoints, versioned prompts, and cost controls.',
+      'Designed task specific workflows to reduce token usage while preserving the context each task required.',
     ],
     technologies:
       'Requirements · Model evaluation · LLM integration · Human review · Cost controls',

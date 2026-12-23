@@ -17,13 +17,13 @@ import s from '../styles/page.module.css';
 
 const SITE_URL = 'https://garoot.ai/';
 
-const TITLE = 'Abdulmajeed Garoot | Software & AI Engineer';
+const TITLE = 'Abdulmajeed Garoot | Software & AI Engineer · AI Project Delivery';
 
 const DESCRIPTION =
-  'Software and AI engineer in Jeddah connecting business requirements with model evaluation, software integration, and controls for quality, cost, and human review. Founder of Mouja.ai. Open to relocation.';
+  'Software and AI engineer in Jeddah focused on AI project delivery, measurable requirements, model evaluation, and software integration with quality, cost, and human review controls. Open to relocation.';
 
 const OG_DESCRIPTION =
-  'Practical AI solutions through requirements analysis, model evaluation, and software delivery. Independent product builder and founder of Mouja.ai.';
+  'AI project delivery through requirements analysis, model evaluation, and software integration. AI Project Manager at Mouja.ai.';
 
 const PERSON_JSON_LD = {
   '@context': 'https://schema.org',

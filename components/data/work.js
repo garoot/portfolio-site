@@ -74,7 +74,7 @@ export const WORK_PROJECTS = [
       {
         k: 'REQUIREMENTS',
         primary: true,
-        t: 'Analyzed reference videos and translated business needs into measurable acceptance criteria.',
+        t: 'Defined acceptance criteria for action accuracy, timing, and visual consistency using reference videos.',
       },
       {
         k: 'EVALUATION',
@@ -83,7 +83,7 @@ export const WORK_PROJECTS = [
       },
       {
         k: 'INTEGRATION',
-        t: 'Integrated two video editing services locally with approvals, versioned prompts, and cost controls.',
+        t: 'Integrated two video editing services in a local test environment with approval checkpoints, versioned prompts, and cost controls.',
       },
       {
         k: 'ARCHITECTURE',

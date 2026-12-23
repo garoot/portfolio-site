@@ -11,13 +11,14 @@ export default function About() {
           <SectionLabel>About</SectionLabel>
 
           <h2 id="about-title" className={s.title}>
-            Software &amp; AI Engineer focused on generative AI solutions and delivery.
+            Software &amp; AI Engineer focused on project delivery and model evaluation.
           </h2>
 
           <p className={s.body}>
             I bring a Master of Data Science and experience building products
-            from the ground up. I connect business goals with data readiness,
-            model evaluation, and integration, guided by CPMAI principles.
+            from the ground up. Guided by CPMAI principles, I connect business
+            goals with data readiness, measurable requirements, model evaluation,
+            and integration.
           </p>
 
           <a className={s.jump} href="#work">
